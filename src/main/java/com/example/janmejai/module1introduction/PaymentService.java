@@ -11,13 +11,13 @@ public class PaymentService {
         System.out.println("Paying...");
     }
 
-    @PostConstruct
-    public void afterinit(){
-        System.out.println("Before paying");
-    }
-
-    @PreDestroy
-    public void beforedestroy(){
-        System.out.println("After Payment");
-    }
+//    @PostConstruct
+//    public void afterinit(){
+//        System.out.println("Before paying");
+//    }
+//
+//    @PreDestroy
+//    public void beforedestroy(){
+//        System.out.println("After Payment");
+//    }
 }
